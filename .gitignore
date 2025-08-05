@@ -1,0 +1,16 @@
+# Ignore virtual environment
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+db.sqlite3
+*.db
+
+# Ignore VSCode settings (optional, if you're using VSCode)
+.vscode/
+
+# Ignore Jupyter Notebook checkpoints (if any)
+.ipynb_checkpoints/
